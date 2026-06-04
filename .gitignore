@@ -1,0 +1,11 @@
+fridge_ai/.env
+fridge_ai/.venv/
+fridge_ai/data/
+fridge_ai/app/__pycache__/
+__pycache__/
+*.py[cod]
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/.metadata
